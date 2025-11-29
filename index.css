@@ -1,0 +1,263 @@
+header {
+    display:flex;
+    justify-content: space-between;
+    background-color: yellow;
+    color:black;
+    align-items: center;
+    padding: 2%;
+
+}
+
+ul {
+    display: flex;
+   gap: 20px;;
+   list-style: none;
+
+}
+
+*{
+    margin: 0px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+nav{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    
+
+
+}
+button{
+    background-color: white;
+    color:black;
+    border: 0px;
+    padding: 10px;
+    border-radius: 40px;
+    font-weight: bold;
+    cursor: pointer;
+  
+}
+
+img {
+    width: 280px;
+    border-radius: 40% 30px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    gap: 40px;
+    margin-left: 200px;
+    
+    
+
+}
+
+section {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    font-size: 20px;
+    gap: 40px;
+    
+
+
+}
+
+
+#info {
+    background-color: red;
+    color: white;
+    border-radius: 40px;
+}
+.Projet {
+    background-color: black;
+    color: white;
+    border-radius: 40px;
+}
+div {
+    border: 80px;
+}
+.description,.image {
+    flex: 1;
+    padding: 70px;
+    
+}
+.description {
+    padding: 110px;
+}
+.section1{
+    display: flex;
+    background-color: blue;
+    text-align: center;
+    padding: 40px;
+    height: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+    flex-direction: column;
+    
+    
+}
+.propos{
+    align-items: center;
+    width: 700px;
+    font-size: 27px;
+    
+
+}
+h1{
+    color: white;
+}
+p{
+    color: white;
+}
+.par{
+    display: flex;
+    gap: 150px;
+    list-style: none;
+    color:white;
+}
+
+.numéro {
+    color: red;
+    font-size: 40px;
+}
+
+.voici{
+    background-color: blue;
+    padding: 0px;
+}
+.Merci{
+    width: 210px;
+    height: 80px;
+    background-color: yellow;
+    border-top-left-radius: 80px;
+    border-top-right-radius: 90px;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    padding: 0px;
+}
+.class{
+    padding: 0px;
+}
+
+.section2{
+    display: flex;
+    background-color:black;
+    text-align: center;
+    align-items: center;
+    padding: 40px;
+    flex-direction: column;
+    height: auto;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+.centrer{
+    width: 700px;  
+}
+.section3{
+    background-color: black;
+    display: flex;
+}
+.icon2{
+    padding: 2px;
+    width: 100px;
+}
+.icon{
+    width: 140px;
+}
+.h1{
+    color: black;
+}
+.class2{
+    display: flex;
+    background-color:bisque;
+    text-align: center;
+    align-items: center;
+    padding: 40px;
+    height: auto;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.skills-container {
+    width: 100%;
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between; 
+}
+
+.column  {
+    width: 48%;
+}
+.skill {
+    margin-bottom: 20px;
+    gap: 10px;
+    align-items: center;
+    color: black;
+    
+}
+.bar {
+    width: 100%;
+    height: 6px;
+    background-color: gray;
+    border-radius: 2px;
+    overflow: hidden;
+    
+}
+.progress {
+    height: 100%;
+    background-color: black;
+}
+.percent {
+    float: right;
+    margin-top: 5px;
+    font-weight: bold;
+    position: relative;
+}
+.version {
+    background-color: bisque ;
+}
+.vie{
+    color: white;
+    background-color: black;
+    
+}
+.contact-section{
+     background-color: black;
+    text-align: center;
+    padding: 60px 20px;
+    text-decoration:white;
+    display: flex;
+    flex-direction: column;
+    
+}
+.info2{
+    margin: 5px ;
+    font-size: 14px 0;
+    
+}
+.social {
+    list-style: none;
+    padding: 0;
+    margin: 20px;
+    flex: 1;
+}
+.social li {
+    display: flex;
+    align-items:10px ;
+    gap: 10px;
+    margin: 8px 0;
+}
+.social img {
+    width: 24px;
+    height: 24px;
+
+}
+.social span {
+    font-size: 14px;
+}
+   
+
